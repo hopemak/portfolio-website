@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>hope-m@k Full Stack Developer Portfolio</title>
+
+    <!-- Font Awesome for Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Add this inside <head> -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./personal.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="container">
+        <div class="logo">Hope-m@k</div>
+
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon"
+          ><i class="fas fa-bars"></i
+        ></label>
+
+        <ul id="menu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header id="home">
+      <div class="content">
+        <h1 class="typewriter">
+          Hello, I'm Hope-m@k <span class="animated-words"></span>
+        </h1>
+        <p>Professional Full Stack Web Developer</p>
+        <button
+          class="btn"
+          onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })"
+        >
+          Get in Touch
+        </button>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a self-driven web developer with a deep passion for turning ideas
+        into functional and engaging digital solutions. I specialize in both
+        front-end and back-end development, giving me the flexibility to bring
+        entire web applications to life from scratch. I believe that good design
+        and clean code go hand-in-hand. Whether it's building an interactive
+        user interface or structuring efficient databases, I strive for
+        excellence in every line of code. What drives me? Learning continuously,
+        solving real problems, and helping others build their digital dreams.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div><i class="fab fa-react"></i><span>React</span></div>
+        <div><i class="fab fa-node-js"></i><span>Node.js</span></div>
+        <div><i class="fas fa-database"></i><span>MongoDB</span></div>
+        <div><i class="fab fa-python"></i><span>Python</span></div>
+        <div><i class="fab fa-php"></i><span>PHP</span></div>
+        <div><i class="fab fa-git-alt"></i><span>Git</span></div>
+        <div><i class="fab fa-docker"></i><span>Docker</span></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-wrapper">
+        <div class="project-card">
+          <a href="https://github.com/yourusername/portfolio" target="_blank">
+            <img
+              src="./sunil-kumar-F2t3CVm5D5U-unsplash.jpg"
+              alt="Portfolio Project Screenshot"
+            />
+          </a>
+          <h3>Portfolio Website</h3>
+          <p>
+            A fully responsive personal portfolio website built with React and
+            modern CSS to showcase projects, skills, and contact information.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <a href="https://github.com/yourusername/portfolio" target="_blank">
+            <img
+              src="./vasanth-FQNErPYq03E-unsplash.jpg"
+              alt="Portfolio Project Screenshot"
+            />
+          </a>
+          <h3>Apple website</h3>
+          <p>
+            A basic Apple website clone created to practice front-end
+            development using HTML and CSS, focusing on layout structure and
+            visual design.
+          </p>
+        </div>
+        <div class="project-card">
+          <a href="https://github.com/yourusername/portfolio" target="_blank">
+            <img
+              src="./amazon11111-1110x635.webp"
+              alt="Portfolio Project Screenshot"
+            />
+          </a>
+          <h3>Amazone website</h3>
+          <p>
+            A basic Amazon website clone built to practice front-end skills,
+            focusing on layout, product display, and styling using HTML and CSS.
+          </p>
+        </div>
+        <div class="project-card">
+          <a href="https://github.com/yourusername/portfolio" target="_blank">
+            <img
+              src="./133723317_116245820353005_2329313439409491877_n.jpg"
+              alt="Portfolio Project Screenshot"
+            />
+          </a>
+          <h3>Haramaya university website</h3>
+          <p>
+            A simple website project for Haramaya University, developed as a
+            Computer Science student at HRU to practice web design and represent
+            the university’s structure using HTML and CSS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" onsubmit="return validateForm(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea
+          id="message"
+          rows="5"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="social-links">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook"
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a
+          href="https://www.instagram.com/hopemake.ai/"
+          target="_blank"
+          aria-label="Instagram"
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a href="https://twitter.com" target="_blank" aria-label="Twitter"
+          ><i class="fab fa-twitter"></i
+        ></a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"
+          ><i class="fab fa-linkedin-in"></i
+        ></a>
+        <a href="https://github.com" target="_blank" aria-label="GitHub"
+          ><i class="fab fa-github"></i
+        ></a>
+      </div>
+      <p>© 2025 Hope-m@k. All rights reserved.</p>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuToggle = document.getElementById("menu-toggle");
+      const menu = document.getElementById("menu");
+
+      menuToggle.addEventListener("change", () => {
+        if (menuToggle.checked) {
+          menu.classList.add("showing");
+        } else {
+          menu.classList.remove("showing");
+        }
+      });
+
+      // Simple form validation & alert
+      function validateForm(event) {
+        event.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !message) {
+          alert("Please fill in all fields.");
+          return false;
+        }
+
+        alert(
+          `Thank you for your message, ${name}! I will get back to you soon.`
+        );
+        document.getElementById("contact-form").reset();
+        return true;
+      }
+
+      // Highlight active nav link on scroll
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll("nav ul li a");
+
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 80;
+          if (pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
